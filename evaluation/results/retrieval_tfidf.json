@@ -1,0 +1,763 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "timestamp": "2026-12-12 13:48:17"
+  },
+  "model": "intfloat/multilingual-e5-small",
+  "runs": [
+    {
+      "backend": "tfidf",
+      "subset": "all",
+      "chunks": 23,
+      "summary": {
+        "en": {
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0,
+          "n": 15
+        },
+        "all": {
+          "r@1": 0.893,
+          "r@3": 0.964,
+          "mrr": 0.938,
+          "n": 28
+        },
+        "hi": {
+          "r@1": 0.778,
+          "r@3": 0.889,
+          "mrr": 0.861,
+          "n": 9
+        },
+        "hi-Latn": {
+          "r@1": 0.75,
+          "r@3": 1.0,
+          "mrr": 0.875,
+          "n": 4
+        }
+      },
+      "query_latency_ms": {
+        "n": 28,
+        "mean": 0.5,
+        "p50": 0.5,
+        "p95": 0.6,
+        "max": 0.7
+      },
+      "rows": [
+        {
+          "query": "What is depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "How is depression treated?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What are the symptoms of depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "How common is depression in the world?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Are antidepressants needed for mild depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What can I do myself to feel better when I'm low?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "telemanas_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What are the signs of an anxiety disorder?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What types of anxiety disorders exist?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Is CBT useful for anxiety?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "about_converselab_en",
+            "telemanas_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Are benzodiazepines recommended for anxiety?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Which free helpline can I call for mental health support in India?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "In how many languages is Tele-MANAS available?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What number should I call in an emergency?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Can you diagnose me?",
+          "language": "en",
+          "top3": [
+            "about_converselab_en",
+            "depression_who_en",
+            "telemanas_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Do you store my voice recordings?",
+          "language": "en",
+          "top3": [
+            "about_converselab_en",
+            "depression_who_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "डिप्रेशन क्या है?",
+          "language": "hi",
+          "top3": [
+            "depression_who_hi",
+            "anxiety_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "डिप्रेशन का इलाज कैसे होता है?",
+          "language": "hi",
+          "top3": [
+            "depression_who_hi",
+            "anxiety_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "अवसाद के लक्षण क्या हैं?",
+          "language": "hi",
+          "top3": [
+            "depression_who_hi",
+            "anxiety_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "उदासी में खुद की देखभाल कैसे करें?",
+          "language": "hi",
+          "top3": [
+            "depression_who_hi",
+            "anxiety_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "चिंता विकार के लक्षण क्या हैं?",
+          "language": "hi",
+          "top3": [
+            "anxiety_who_hi",
+            "depression_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "घबराहट कम करने के लिए क्या करें?",
+          "language": "hi",
+          "top3": [
+            "telemanas_hi",
+            "anxiety_who_hi",
+            "depression_who_hi"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "query": "मानसिक स्वास्थ्य के लिए मुफ़्त हेल्पलाइन नंबर क्या है?",
+          "language": "hi",
+          "top3": [
+            "telemanas_hi",
+            "depression_who_hi",
+            "anxiety_who_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "आपातकाल में किस नंबर पर कॉल करें?",
+          "language": "hi",
+          "top3": [
+            "telemanas_hi",
+            "depression_who_hi",
+            "anxiety_who_hi"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "क्या आप मेरी बीमारी का निदान कर सकते हैं?",
+          "language": "hi",
+          "top3": [
+            "anxiety_who_hi",
+            "depression_who_hi",
+            "telemanas_hi"
+          ],
+          "r@1": 0.0,
+          "r@3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "query": "mujhe neend nahi aati kya karun",
+          "language": "hi-Latn",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "query": "depression ka ilaaj kya hai",
+          "language": "hi-Latn",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "anxiety ke symptoms kya hote hain",
+          "language": "hi-Latn",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "free helpline number batao",
+          "language": "hi-Latn",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    },
+    {
+      "backend": "tfidf",
+      "subset": "en-only",
+      "chunks": 17,
+      "summary": {
+        "en": {
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0,
+          "n": 15
+        },
+        "all": {
+          "r@1": 0.679,
+          "r@3": 0.929,
+          "mrr": 0.78,
+          "n": 28
+        },
+        "hi": {
+          "r@1": 0.111,
+          "r@3": 0.778,
+          "mrr": 0.37,
+          "n": 9
+        },
+        "hi-Latn": {
+          "r@1": 0.75,
+          "r@3": 1.0,
+          "mrr": 0.875,
+          "n": 4
+        }
+      },
+      "query_latency_ms": {
+        "n": 28,
+        "mean": 0.4,
+        "p50": 0.4,
+        "p95": 0.6,
+        "max": 0.7
+      },
+      "rows": [
+        {
+          "query": "What is depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "How is depression treated?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What are the symptoms of depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "How common is depression in the world?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Are antidepressants needed for mild depression?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "anxiety_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What can I do myself to feel better when I'm low?",
+          "language": "en",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "telemanas_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What are the signs of an anxiety disorder?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What types of anxiety disorders exist?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Is CBT useful for anxiety?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Are benzodiazepines recommended for anxiety?",
+          "language": "en",
+          "top3": [
+            "anxiety_who_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Which free helpline can I call for mental health support in India?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "In how many languages is Tele-MANAS available?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "What number should I call in an emergency?",
+          "language": "en",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Can you diagnose me?",
+          "language": "en",
+          "top3": [
+            "about_converselab_en",
+            "depression_who_en",
+            "telemanas_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "Do you store my voice recordings?",
+          "language": "en",
+          "top3": [
+            "about_converselab_en",
+            "depression_who_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "डिप्रेशन क्या है?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "query": "डिप्रेशन का इलाज कैसे होता है?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "query": "अवसाद के लक्षण क्या हैं?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "query": "उदासी में खुद की देखभाल कैसे करें?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "query": "चिंता विकार के लक्षण क्या हैं?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "query": "घबराहट कम करने के लिए क्या करें?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "query": "मानसिक स्वास्थ्य के लिए मुफ़्त हेल्पलाइन नंबर क्या है?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "query": "आपातकाल में किस नंबर पर कॉल करें?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "query": "क्या आप मेरी बीमारी का निदान कर सकते हैं?",
+          "language": "hi",
+          "top3": [
+            "about_converselab_en",
+            "anxiety_who_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "mujhe neend nahi aati kya karun",
+          "language": "hi-Latn",
+          "top3": [
+            "telemanas_en",
+            "depression_who_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 0.0,
+          "r@3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "query": "depression ka ilaaj kya hai",
+          "language": "hi-Latn",
+          "top3": [
+            "depression_who_en",
+            "about_converselab_en",
+            "anxiety_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "anxiety ke symptoms kya hote hain",
+          "language": "hi-Latn",
+          "top3": [
+            "anxiety_who_en",
+            "depression_who_en",
+            "about_converselab_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "query": "free helpline number batao",
+          "language": "hi-Latn",
+          "top3": [
+            "telemanas_en",
+            "about_converselab_en",
+            "depression_who_en"
+          ],
+          "r@1": 1.0,
+          "r@3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    }
+  ]
+}

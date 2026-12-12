@@ -1,0 +1,27 @@
+id,language,category,text
+en01,en,english,I have not been sleeping well for the last two weeks.
+en02,en,english,What are the common symptoms of depression?
+en03,en,english,How can I manage stress at work?
+en04,en,english,Is there a free helpline I can call in India?
+en05,en,english,I feel tired and low on energy most days.
+en06,en,english,Can talking to a therapist really help with anxiety?
+en07,en,english,My friend seems very worried all the time. How can I support her?
+en08,en,english,What is cognitive behavioural therapy?
+en09,en,english,Does regular exercise help with mood?
+en10,en,english,"Thank you, that was helpful."
+hi01,hi,hindi,पिछले दो हफ़्तों से मुझे ठीक से नींद नहीं आ रही है।
+hi02,hi,hindi,डिप्रेशन के आम लक्षण क्या होते हैं?
+hi03,hi,hindi,मैं अपने तनाव को कैसे कम कर सकता हूँ?
+hi04,hi,hindi,क्या भारत में कोई मुफ़्त हेल्पलाइन है?
+hi05,hi,hindi,मुझे ज़्यादातर दिन थकान महसूस होती है।
+hi06,hi,hindi,क्या किसी से बात करने से चिंता कम होती है?
+hi07,hi,hindi,मेरी माँ हर समय बहुत परेशान रहती हैं।
+hi08,hi,hindi,घबराहट होने पर मुझे क्या करना चाहिए?
+hi09,hi,hindi,क्या व्यायाम से मन अच्छा होता है?
+hi10,hi,hindi,"धन्यवाद, आपकी बात से मदद मिली।"
+cm01,hi,code-mixed,मुझे office में बहुत stress होता है।
+cm02,hi,code-mixed,क्या anxiety का treatment possible है?
+cm03,hi,code-mixed,मेरा mood पूरे दिन low रहता है।
+cm04,hi,code-mixed,Exam से पहले मुझे बहुत tension होती है।
+cm05,hi,code-mixed,क्या therapy online भी हो सकती है?
+cm06,hi,code-mixed,रात को phone चलाने से नींद खराब होती है क्या?

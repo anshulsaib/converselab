@@ -1,0 +1,16 @@
+# ConverseLab - tested with Python 3.11 (macOS Apple Silicon target) and 3.13 (Linux CI).
+# Web backend
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+requests>=2.31
+numpy>=1.26
+# Speech
+faster-whisper>=1.0.3        # Whisper via CTranslate2; bundles PyAV, so no system FFmpeg is needed
+av>=11,<17                   # PyAV 19 removed an argument faster-whisper 1.2.1 still passes (decode fails); 16.x works
+edge-tts>=6.1.12             # neural Hindi / English voices (online); macOS 'say' is the offline option
+# RAG
+scikit-learn>=1.4            # TF-IDF baseline retriever
+sentence-transformers>=3.0   # multilingual-e5 embeddings (pulls in PyTorch; Apple Silicon wheels exist)
+pypdf>=4.0                   # PDF ingestion

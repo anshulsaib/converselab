@@ -1,0 +1,29 @@
+query,language,relevant
+What is depression?,en,depression_who_en|depression_who_hi
+How is depression treated?,en,depression_who_en|depression_who_hi
+What are the symptoms of depression?,en,depression_who_en|depression_who_hi
+How common is depression in the world?,en,depression_who_en
+Are antidepressants needed for mild depression?,en,depression_who_en|depression_who_hi
+What can I do myself to feel better when I'm low?,en,depression_who_en|depression_who_hi
+What are the signs of an anxiety disorder?,en,anxiety_who_en|anxiety_who_hi
+What types of anxiety disorders exist?,en,anxiety_who_en
+Is CBT useful for anxiety?,en,anxiety_who_en|anxiety_who_hi
+Are benzodiazepines recommended for anxiety?,en,anxiety_who_en
+Which free helpline can I call for mental health support in India?,en,telemanas_en|telemanas_hi
+In how many languages is Tele-MANAS available?,en,telemanas_en|telemanas_hi
+What number should I call in an emergency?,en,telemanas_en|telemanas_hi
+Can you diagnose me?,en,about_converselab_en
+Do you store my voice recordings?,en,about_converselab_en
+डिप्रेशन क्या है?,hi,depression_who_hi|depression_who_en
+डिप्रेशन का इलाज कैसे होता है?,hi,depression_who_hi|depression_who_en
+अवसाद के लक्षण क्या हैं?,hi,depression_who_hi|depression_who_en
+उदासी में खुद की देखभाल कैसे करें?,hi,depression_who_hi|depression_who_en
+चिंता विकार के लक्षण क्या हैं?,hi,anxiety_who_hi|anxiety_who_en
+घबराहट कम करने के लिए क्या करें?,hi,anxiety_who_hi|anxiety_who_en
+मानसिक स्वास्थ्य के लिए मुफ़्त हेल्पलाइन नंबर क्या है?,hi,telemanas_hi|telemanas_en
+आपातकाल में किस नंबर पर कॉल करें?,hi,telemanas_hi|telemanas_en
+क्या आप मेरी बीमारी का निदान कर सकते हैं?,hi,about_converselab_en
+mujhe neend nahi aati kya karun,hi-Latn,depression_who_en|depression_who_hi|anxiety_who_en|anxiety_who_hi
+depression ka ilaaj kya hai,hi-Latn,depression_who_en|depression_who_hi
+anxiety ke symptoms kya hote hain,hi-Latn,anxiety_who_en|anxiety_who_hi
+free helpline number batao,hi-Latn,telemanas_en|telemanas_hi

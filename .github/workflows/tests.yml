@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      # sentence-transformers (PyTorch) is not needed: the tests use the TF-IDF backend and fakes.
+      - run: pip install fastapi "uvicorn[standard]" python-multipart python-dotenv requests numpy scikit-learn pypdf faster-whisper "av>=11,<17" edge-tts pytest httpx
+      - run: pytest

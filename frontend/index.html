@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConverseLab - Hindi-English voice assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>ConverseLab</h1>
+    <p class="sub">Multilingual (Hindi-English) voice assistant · educational prototype</p>
+  </header>
+
+  <div class="disclaimer" id="disclaimer">
+    Educational prototype. It does not diagnose any condition and does not replace a doctor, psychiatrist or psychologist.
+    If you are in distress, call <b>Tele-MANAS 14416</b> (free, 24×7) or <b>112</b> in an emergency.
+    Voice recordings are not saved.
+  </div>
+
+  <section class="controls">
+    <label>Language
+      <select id="language">
+        <option value="auto">Auto-detect</option>
+        <option value="hi">हिंदी (Hindi)</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="speak" checked> Speak replies</label>
+    <button id="newSession" class="secondary">New session</button>
+    <span id="status" class="status">Connecting…</span>
+  </section>
+
+  <section id="log" class="log" aria-live="polite"></section>
+
+  <section class="input">
+    <button id="record" class="record">● Record</button>
+    <label class="upload secondary">Upload audio<input type="file" id="audioFile" accept="audio/*,.webm,.m4a,.mp3,.wav" hidden></label>
+    <form id="textForm">
+      <input id="textInput" type="text" placeholder="…or type a message (Hindi or English)" autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer id="health" class="health"></footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
